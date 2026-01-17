@@ -1,0 +1,42 @@
+{
+  "name": "docdevsystem",
+  "version": "0.1.0",
+  "description": "Development Session Documentation & Knowledge Management System",
+  "main": "src/main/index.js",
+  "author": "Patrick Tang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pattang56892/DocDevSystem.git"
+  },
+  "scripts": {
+    "dev": "echo 'Development server - To be implemented'",
+    "build": "echo 'Build - To be implemented'",
+    "start": "echo 'Start application - To be implemented'",
+    "test": "echo 'Tests - To be implemented'",
+    "db:setup": "echo 'Database setup - To be implemented'",
+    "db:migrate": "echo 'Database migration - To be implemented'"
+  },
+  "keywords": [
+    "documentation",
+    "knowledge-management",
+    "development-tools",
+    "session-tracking",
+    "team-collaboration"
+  ],
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
